@@ -1,6 +1,6 @@
 #include "utils.h"
 #include "truncated_normal.h"
-#include "json.hpp" //include third-party json library
+#include <nlohmann/json.hpp>
 #include <boost/math/special_functions/erf.hpp> 
 #include <cmath>
 #include <string_view>
