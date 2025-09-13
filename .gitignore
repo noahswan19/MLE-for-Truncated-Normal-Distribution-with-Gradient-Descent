@@ -1,0 +1,30 @@
+# Build outputs
+*.exe
+*.out
+*.o
+main
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# CMake artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# External dependencies
+include/json.hpp
+external/
+
+# Data files
+data/output.csv
+data/*.csv
+
+# Project-specific files to exclude
+TODO.txt
+
