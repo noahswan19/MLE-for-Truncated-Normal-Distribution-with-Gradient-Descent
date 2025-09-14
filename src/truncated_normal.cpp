@@ -1,3 +1,9 @@
+/**
+ * @file truncated_normal.cpp
+ * @brief Implementation of truncated normal distribution utilities
+ *
+ * Provides function definitions for operations related to the truncated normal distribution.
+ */
 #include "truncated_normal.h"
 #include <boost/math/distributions/normal.hpp> // for normal_distribution, faster than <cmath>
 #include <cmath> // for exp, log, erf

@@ -1,3 +1,10 @@
+/**
+ * @file gradient_descent.cpp
+ * @brief Implementation of MLE via gradient descent
+ *
+ * Includes function to estimate parameters of truncated normal distribution using gradient descent
+ * optimizing mu and sigma (or log(sigma)).
+ */
 #include "gradient_descent.h"
 #include "truncated_normal.h"
 #include <cmath>

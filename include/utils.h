@@ -1,3 +1,11 @@
+/**
+ * @file utils.h
+ * @brief Program configuration struct, random number generation, and I/O utilities
+ *
+ * Provides definition of struct to handle configuration for program execution along with declarations for
+ * utilities to read in the JSON config file and write to csv. Includes Random namespace to aid in 
+ * generating samples from truncated normal distribution.
+ */
 #ifndef UTILS_H_INCLUDED
 #define UTILS_H_INCLUDED
 

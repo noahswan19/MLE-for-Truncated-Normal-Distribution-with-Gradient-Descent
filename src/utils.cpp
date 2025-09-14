@@ -1,3 +1,10 @@
+/**
+ * @file utils.cpp
+ * @brief Implementation of I/O utilities and truncated normal number generation
+ *
+ * Includes function definitions for I/O utilities along with definitions for functions
+ * used to generate random data from a parameterized truncated normal distribution.
+ */
 #include "utils.h"
 #include "truncated_normal.h"
 #include <nlohmann/json.hpp>

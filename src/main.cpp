@@ -1,10 +1,15 @@
+/**
+ * @file main.cpp
+ * @brief Script to execute number generation and MLE of parameters.
+ *
+ * Reads in configuration from config.json, generates data based on config,
+ * estimates parameters for data using gradient descent, and writes data to csv.
+ */
 #include "truncated_normal.h"
 #include "gradient_descent.h"
 #include "utils.h"
-
 #include <iostream>
 #include <vector>
-
 
 int main()
 {
@@ -39,12 +44,3 @@ int main()
 
     return 0;
 }
-
-
-// compile command -> need include the folder and for boost
-
-//clang++ -std=c++23 \
-//-I "/Users/noahswan/Local Documents/TND Gradient Descent/include" \
-//-I /opt/homebrew/opt/boost/include \
-//src/*.cpp -o main
-

@@ -1,3 +1,11 @@
+/**
+ * @file truncated_normal.h
+ * @brief TruncNormDist class and other truncated normal declarations.
+ *
+ * Includes definition of truncated normal distribution class with bounds checking
+ * along with declarations for functions involving the likelihood function of
+ * the truncated normal distribution.
+ */
 #ifndef TRUNCATED_NORMAL_H_INCLUDED
 #define TRUNCATED_NORMAL_H_INCLUDED
 

@@ -1,3 +1,10 @@
+/**
+ * @file gradient_descent.h
+ * @brief Declaration for MLE function using gradient descent.
+ *
+ * Provides function declaration and documentation for function to
+ * get estimate truncated normal distribution parameters with MLE.
+ */
 #ifndef GRADIENT_DESCENT_H_INCLUDED
 #define GRADIENT_DESCENT_H_INCLUDED
 
